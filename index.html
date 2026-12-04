@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sufyan Hussain — Data Analytics Portfolio</title>
-  <meta name="description" content="Data Analytics portfolio of Sufyan Hussain — Power BI, SQL, Excel, Python. 4+ years business experience in Pakistan's cotton industry." />
+  <meta name="description" content="Data Analytics portfolio of Sufyan Hussain — Power BI, SQL, Excel, Python. 5+ years business experience in Pakistan's cotton industry." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
@@ -37,8 +37,7 @@
       <p class="hero-eyebrow">Portfolio · Data Analytics</p>
       <h1 class="hero-name">Sufyan Hussain</h1>
       <p class="hero-role">
-        IT student &amp; aspiring Data Analyst with 4+ years of real business experience
-        in Pakistan's cotton import/export industry. I turn raw data into decisions.
+        Data Analyst with 5+ years of experience across international Business Sourcing, multi-category supply chain analytics, and procurement operations. I turn raw data into decisions.
       </p>
       <div class="hero-tags">
         <span class="tag">Power BI</span>
@@ -46,11 +45,12 @@
         <span class="tag">Excel</span>
         <span class="tag">Data Cleaning</span>
         <span class="tag">Python</span>
+        <span class="tag">Streamlit</span>
         <span class="tag">Cotton &amp; Commodity Trade</span>
       </div>
       <div class="hero-btns">
         <a href="#projects" class="hero-cta">View My Work</a>
-        <a href="Certificates/Sufyan Hussain-Resume.pdf" download="Sufyan_Hussain_CV" class="hero-cta hero-cta--outline">Download CV ↓</a>
+        <a href="Certificates/Sufyan Resume.pdf" download="Sufyan_Hussain_CV.pdf" class="hero-cta hero-cta--outline">Download CV ↓</a>
       </div>
 
     </div>
@@ -63,18 +63,18 @@
       <h2 class="section-title">About Me</h2>
       <div class="about-grid">
         <div class="about-text stagger">
-          <p>I'm an IT student at Virtual University of Pakistan with a background most data candidates don't have — 4 years of hands-on work inside a real cotton trading business.</p>
+          <p>I'm an IT Graduate at Virtual University of Pakistan with a background most data candidates don't have — 5 years of hands-on work inside a real cotton trading business.</p>
           <p>In that time I evaluated hundreds of international supplier offers, tracked pricing trends, assessed quality data, and supported procurement decisions. Not in theory — in a live business environment at the Karachi Cotton Exchange.</p>
           <p>Now I'm building the technical layer on top of that: Power BI, SQL, Excel, and Python — with a long-term goal of moving into Data Engineering.</p>
           <p>My edge is simple: I understand how data actually gets used inside a business, not just how to query it.</p>
         </div>
         <div class="about-facts stagger">
           <div class="fact-item">
-            <div class="fact-number">4+</div>
+            <div class="fact-number">5+</div>
             <div class="fact-label">Years Business Experience</div>
           </div>
           <div class="fact-item">
-            <div class="fact-number">4</div>
+            <div class="fact-number">6</div>
             <div class="fact-label">Data &amp; Dev Projects Built</div>
           </div>
           <div class="fact-item">
@@ -112,7 +112,7 @@
             <li>HTML, CSS, JavaScript</li>
             <li>PHP</li>
             <li>MySQL Databases</li>
-            <li>Python (learning)</li>
+            <li>Python (Pandas, Streamlit, SQLite)</li>
             <li>CRUD &amp; Authentication</li>
           </ul>
         </div>
@@ -138,7 +138,23 @@
       <div class="exp-list">
         <div class="exp-item">
           <div class="exp-meta">
-            <p class="exp-period">2023 – Present</p>
+            <p class="exp-period">Oct 2026 – Present</p>
+            <p class="exp-company">Zia-ul-Haq &amp; Sons (Pvt.) Ltd<br>Karachi Super Highway</p>
+          </div>
+          <div class="exp-content">
+            <h3 class="exp-role">Sr. Procurement Officer (Data Analyst)</h3>
+            <p class="exp-desc">End-to-end supply chain and procurement analytics across groceries, fresh produce (FnV), LPG, and apparel.</p>
+            <ul class="exp-bullets">
+              <li>Analyze supply chain and procurement data across multiple categories—both individually and on a consolidated company-wide basis.</li>
+              <li>Compare official Commissioner Karachi market rates against actual vendor procurement rates to identify savings and cost overruns.</li>
+              <li>Monitor supplier payment statuses, GRN settlements, and pending balances to support financial reconciliation and negotiations.</li>
+              <li>Built automated Python, SQLite, and Streamlit workflows to normalize commodity units, parse daily vendor quote PDFs, and generate executive reports.</li>
+            </ul>
+          </div>
+        </div>
+        <div class="exp-item">
+          <div class="exp-meta">
+            <p class="exp-period">2023 – 2026</p>
             <p class="exp-company">Dadasons Private Limited<br>Karachi Cotton Exchange</p>
           </div>
           <div class="exp-content">
@@ -172,12 +188,31 @@
     </div>
   </section>
 
+
+
   <!-- PROJECTS -->
   <section id="projects">
     <div class="container">
       <p class="section-label">What I've Built</p>
       <h2 class="section-title">Projects</h2>
       <div class="projects-grid stagger">
+
+        <div class="project-card">
+          <div class="project-placeholder project-placeholder--powerbi">
+            <svg width="40" height="40" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path d="M3 3v18h18"/><path d="M7 16l4-4 4 4 4-6"/></svg>
+            <span class="project-tool-badge">Python · Streamlit</span>
+          </div>
+          <div class="project-body">
+            <p class="project-tech">Python · Streamlit · SQLite · pdfplumber</p>
+            <h3 class="project-title">FnV Supply Chain Price Comparison &amp; Analytics Platform</h3>
+            <p class="project-desc">Live procurement analytics platform comparing official Commissioner Karachi market rates against vendor procurement rates across periods, categories, and suppliers—identifying whether the company is paying above or below market benchmarks, normalizing units and seasonal varieties, and tracking daily pre-GRN vendor quotes from uploaded PDFs.</p>
+            <div class="project-links">
+              <a href="https://fruits-veg-price-comparison.streamlit.app/" target="_blank" rel="noopener" class="project-download project-download--pdf">
+                Live Dashboard ↗
+              </a>
+            </div>
+          </div>
+        </div>
 
         <div class="project-card">
           <div class="project-placeholder project-placeholder--powerbi">
@@ -384,15 +419,15 @@
           feel free to reach out directly.
         </p>
         <div class="contact-links">
-          <a href="mailto:sufyanhussain723@gmail.com" class="contact-link">
+          <a href="mailto:Sufyanhussain.ds@gmail.com" class="contact-link">
             <span class="contact-icon">✉</span>
-            sufyanhussain.ds@gmail.com
+            Sufyanhussain.ds@gmail.com
           </a>
-          <a href="tel:+923168612173" class="contact-link">
+          <a href="tel:+923253466922" class="contact-link">
             <span class="contact-icon">📞</span>
-            +92 316 8612173
+            +92 325 3466922
           </a>
-          <a href="https://linkedin.com/in/sufyan-hussain-387942316/" target="_blank" rel="noopener" class="contact-link">
+          <a href="https://linkedin.com/in/sufyan-hussain-387942316" target="_blank" rel="noopener" class="contact-link">
             <span class="contact-icon">in</span>
             LinkedIn Profile
           </a>
@@ -408,7 +443,7 @@
   <!-- FOOTER -->
   <footer>
     <div class="container">
-      © 2025 Sufyan Hussain · Data Analytics Portfolio · Karachi, Pakistan
+      © 2026 Sufyan Hussain · Data Analytics Portfolio · Karachi, Pakistan
     </div>
   </footer>
 
